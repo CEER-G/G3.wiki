@@ -1,0 +1,10 @@
+# Introduction
+## Mentor_name: Prof.Sachidananda T.G.
+|Sno|Name|Rno|Srn|Group no|Phn no|Address|Hobbies|Image|
+|---|----|---|---|--------|------|-------|-------|------|
+|1|Chandni Kumari|704|02fe22bcs026|G3|8899182572|Jammu|Badminton|<img src="https://github.com/chandni704/introduction/blob/main/chandni3.jpg" height=100px width=100px/>|
+|2|Abhishek Angadi|719|02fe22bcs005|G3|7019173537|Mahalingapur|Cricket|
+|3|Swayam Mane|720|02fe22bec113|G3|8867741774|Nippani|Volleyball|
+|4|Sachin Sidnal|723|02fe22bec073|G3|6362735788|Rainapur|Volleyball|
+
+
