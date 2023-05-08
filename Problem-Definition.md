@@ -338,6 +338,13 @@ Sl.No | Constraints
 
 </html>
 
+# Problem definition version 1.2:-
+Design a semi-automatic pen dispensing machine, it should be portable and user friendly. Machine should not exceed weight of 5 kg and dimension of 1.5 cubic ft. The Machine should dispense one pen at a time and that should be blue or black of 10 rupees. The machine should be build with in the budget of 4000 rupees.
+
+# 1.5 Establish Functions
+Step 1: Prepare a list of design functions
+|        Table 5: Identified function           |
+|-----------------------------------------------|
 
 
 
