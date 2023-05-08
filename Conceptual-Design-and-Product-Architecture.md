@@ -117,7 +117,7 @@ Design should be durable | Design will be portable
 ## 2.5 Establishing Means- Morphological Chart
 |Sno|Sub-Functions|Means  1|Means 2|
 |---|---------|------|------|
-|1.|Sensing the coin|
+|1.|Sensing the coin|<img src="https://github.com/CEER-G/G3/blob/main/infrared.jpg" height=100px width=100px/>|<img src=
 |2.|Pen movement|
 |3.|Dispenser|
 |4.|Power Source|
