@@ -118,7 +118,7 @@ Design should be durable | Design will be portable
 |Sno|Sub-Functions|Means  1|Means 2|
 |---|---------|------|------|
 |1.|Sensing the coin|<img src="https://github.com/CEER-G/G3/blob/main/infrared.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/proximity.jpg" height=100px width=100px/>|
-|2.|Pen movement|
+|2.|Pen movement|<img src=
 |3.|Dispenser|
 |4.|Power Source|
 |5.|Process Completion|
