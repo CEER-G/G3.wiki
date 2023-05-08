@@ -1,6 +1,7 @@
 # Need Statement: 
  A shopkeeper wants to buy a semiautomatic pen dispensing machine because of increase in demand of students.
 ## 1.1 Question and Answer
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -14,7 +15,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/abhis/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/abhis/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -83,7 +84,7 @@ td
 	background:#D1F1DA;
 	mso-pattern:black none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -116,6 +117,80 @@ td
 # 1.2 Basic survey and requirements 
 |  Table 2: observation from a literature survey  |
 |-------------------------------------------------|
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/abhis/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/abhis/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+-->
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Sl.No | Observation From Surveys | Requirements
+-- | -- | --
+1 | Weight | It should be easy to carry and transportable.
+2 | No of pen to be despensed | One at a time.
+3 | Cost | It should be build with in minimum budget.
+4 | Material to be used | Material used to build, must be non toxic and light in weight.
+5 |   |  
+
+
+
+</body>
+
+</html>
+
+# 1.3 Identifying Client's Objectives
+Step 1: Prepare a list of design objectives
+|    Table 3: Objectives identified            |
+|----------------------------------------------|
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -165,20 +240,20 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 -->
-</style>
+
 </head>
 
 <body link="#0563C1" vlink="#954F72">
 
 
 
-Sl.No | Observation From Surveys | Requirements
--- | -- | --
-1 | Weight | It should be easy to carry and transportable.
-2 | No of pen to be despensed | One at a time.
-3 | Cost | It should be build with in minimum budget.
-4 | Material to be used | Material used to build, must be non toxic and light in weight.
-5 |   |  
+  |  
+-- | --
+Sl.No | Objectives
+1 | Machine Should be Semi-automatic
+2 | Machine should be portable.
+3 | Battery should be Ac powered
+4 | The machine should dispense blue or black pen
 
 
 
@@ -186,11 +261,12 @@ Sl.No | Observation From Surveys | Requirements
 
 </html>
 
-# 1.3 Identifying Client's Objectives
-Step 1: Prepare a list of design objectives
-|    Table 3: Objectives identified            |
-|----------------------------------------------|
-
+# Problem definition version 1.1:-
+Design a semi-automatic pen dispensing machine, which should be portable and user-friendly.
+# 1.4 Identify constraints
+Step 1: Prepare a list of design constraints
+|       Table 4: Identified Constraints               |
+|-----------------------------------------------------|
 
 
 
