@@ -120,6 +120,6 @@ Design should be durable | Design will be portable
 |1.|Sensing the coin|<img src="https://github.com/CEER-G/G3/blob/main/infrared.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/proximity.jpg" height=100px width=100px/>|
 |2.|Pen movement|<img src="https://github.com/CEER-G/G3/blob/main/conveyoe%20belt.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/roller%20belt.jpg" height=100px width=100px/>|
 |3.|Dispenser|<img src="https://github.com/CEER-G/G3/blob/main/servo%20m.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/dc.jpg" height=100px width =100px/>|
-|4.|Power Source|<img src="https://github.com/CEER-G/G3/blob/main/adaptor.jpg" height=100px width=100px/>|<img src="
+|4.|Power Source|<img src="https://github.com/CEER-G/G3/blob/main/adaptor.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/battery.jpg" height=100px width=100px/>|
 |5.|Process Completion|
 |6.|Storing the pens|
