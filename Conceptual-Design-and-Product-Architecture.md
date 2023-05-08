@@ -1,1 +1,125 @@
 # 2.1 Establishing Functions
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+
+<meta name=Generator content="Microsoft Excel">
+<!--[if !mso]>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+
+<!--.font0
+	{color:#000000;
+	font-size:10.0pt;
+	font-family:Arial;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;}
+.font1
+	{color:#000000;
+	font-size:10.0pt;
+	font-family:Arial;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;}
+.font2
+	{color:#000000;
+	font-size:10.0pt;
+	font-family:Arial;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-left:1px;
+	padding-right:1px;
+	mso-ignore:padding;
+	color:#000000;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	text-align:general;
+	vertical-align:bottom;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-protection:locked visible;}
+.et2
+	{color:#000000;
+	font-weight:700;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border:.5pt solid #000000;
+	background:#F4CCCC;
+	mso-pattern:#F4CCCC none;
+	text-align:center;
+	white-space:normal;}
+.et3
+	{color:#000000;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border:.5pt solid #000000;
+	background:#FFF2CC;
+	mso-pattern:#FFF2CC none;}
+.et4
+	{mso-generic-font-family:auto;
+	mso-font-charset:134;
+	background:#FFF2CC;
+	mso-pattern:#FFF2CC none;
+	text-align:left;}
+-->
+
+</head>
+<body>
+<!--StartFragment-->
+
+
+Functions from User Perspective | Functions from Designer perspective
+-- | --
+It should sense the coin | Senses the coin by IR sensor
+It should dispense properly | Dispensing done by some mechanism
+It should give indications | Indications on LED
+It should store pens in a proper manner | Stores multiple pens in sequence
+Can the machine be used for multiple time? | Machine can be used for a peroid of time
+It should have some special features like ink refills | Want increase in budget
+servicing should be good | Machine will be maintained
+Design should be durable | Design will be portable
+
+
+<!--EndFragment-->
+</body>
+
+</html>
+
+
+## 2.2 Function Tree
+![image](https://user-images.githubusercontent.com/131332266/236849551-642ec9b2-fb27-4300-998e-07679665a064.png)
+
+## 2.3 Function Clustering
+![image](https://user-images.githubusercontent.com/131332266/236850166-6eba8d30-897c-47ea-8978-12d1b0a681f3.png)
+## 2.3 Sub Systems Identified
+1. Storing Unit
+2. Interfacing Unit
+3. Sensing Unit
+4. Dispensing Unit
+## 2.5 Establishing Means- Morphological Chart
+|Sno|Sub-Functions|Means  1|Means 2|
+|---|---------|------|------|
+|1.|Sensing the coin|
+|2.|Pen movement|
+|3.|Dispenser|
+|4.|Power Source|
+|5.|Process Completion|
+|6.|Storing the pens|
