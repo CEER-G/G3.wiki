@@ -125,7 +125,7 @@ Design should be durable | Design will be portable
 |    |              |Servo|DC motor|Stepper motor|        |
 |4.|Power Source|<img src="https://github.com/CEER-G/G3/blob/main/adaptor.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/battery.jpg" height=100px width=100px/>|
 |   |            |Adaptor |Battery|    |      |
-|5.|Process Completion|<img src="https://github.com/CEER-G/G3/blob/main/lcd.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/led.jpg" height=100px width=100px/>|<img srx="https://github.com/CEER-G/G3/blob/main/buzzer.jpg" height=100px width=100px/>|<imd src="
+|5.|Process Completion|<img src="https://github.com/CEER-G/G3/blob/main/lcd.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/led.jpg" height=100px width=100px/>|<img srx="" height=100px width=100px/>|<imd src="
 |     |       |LCD Display|LED Display|Buzzer|Speaker|
 |6.|Storing the pens|<img src="https://github.com/CEER-G/G3/blob/main/acrylic.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/foam.jpg" height=100px width=100px/>|
 |     |       |Acrylic|Foam|      |     |
