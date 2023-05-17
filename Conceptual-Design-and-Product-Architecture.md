@@ -109,7 +109,7 @@ Design should be durable | Design will be portable
 
 ## 2.3 Function Clustering
 ![image](https://user-images.githubusercontent.com/131332266/236850166-6eba8d30-897c-47ea-8978-12d1b0a681f3.png)
-## 2.3 Sub Systems Identified
+## 2.4 Sub Systems Identified
 1. Storing Unit
 2. Interfacing Unit
 3. Sensing Unit
