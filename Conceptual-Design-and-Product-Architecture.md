@@ -156,7 +156,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_353b/AC/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_353b/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -266,7 +266,7 @@ td
 	background:#CCCCCC;
 	mso-pattern:#CCCCCC none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -284,7 +284,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_2196/AC/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_2196/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -394,7 +394,7 @@ td
 	background:#CCCCCC;
 	mso-pattern:#CCCCCC none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -414,7 +414,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_2196/AC/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_2196/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -524,7 +524,7 @@ td
 	background:#CCCCCC;
 	mso-pattern:#CCCCCC none;}
 -->
-</style>
+
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
@@ -550,7 +550,11 @@ td
 |   |Use of standard parts|7|Aware of components|
 |   |Cost|5|cost is fixed i.e.3500|
 |  |   |   |  |
-|4| 
+|4|Safety|18|Proper design with proper concept|
+|  |Ease of use|12|Modified and light weighted components|
+|   |Portability|10|Light weighted components|
+|   |Use of standard parts|-7|Aware about components|
+|  |Cost|5|cost is fixed i.e. 3500|
  
 
 
