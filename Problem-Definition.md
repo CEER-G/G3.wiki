@@ -103,7 +103,7 @@ td
 7 | It should despense   single colour or multiple colour pen? | Single colour pen. |   |   | yes
 8 | Which colour pen do   you want dispense? | Blue | Yes |   |  
 9 | What type of   dispensing system do you want? | It should work on   sensor. |   | yes |  
-10 | How you are going to   show process complition? | Through Display |   | yes |  
+10 | How you are going to   show process completion? | Through Display |   | yes |  
 11 | What is the budget? | 4000/- |   |   | yes
 12 | Do you want coin   based or bluetooth based machine? | Coin based. |   | Yes |  
 13 | How much rupees pen   do you want to dispense? | 10 rupees. |   |   | yes
@@ -176,7 +176,7 @@ td
 Sl.No | Observation From Surveys | Requirements
 -- | -- | --
 1 | Weight | It should be easy to carry and transportable.
-2 | No of pen to be despensed | One at a time.
+2 | No of pen to be dispensed | One at a time.
 3 | Cost | It should be build with in minimum budget.
 4 | Material to be used | Material used to build, must be non toxic and light in weight.
 5 |   |  
