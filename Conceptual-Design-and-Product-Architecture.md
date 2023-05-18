@@ -105,7 +105,8 @@ Design should be durable | Design will be portable
 
 
 ## 2.2 Function Tree
-![image](https://user-images.githubusercontent.com/131332266/236849551-642ec9b2-fb27-4300-998e-07679665a064.png)
+![image](https://github.com/CEER-G/G3/assets/131332266/ed36704c-28c2-4959-9fe5-386b2a04ddcf)
+
 
 ## 2.3 Function Clustering
 ![image](https://user-images.githubusercontent.com/131332266/236850166-6eba8d30-897c-47ea-8978-12d1b0a681f3.png)
@@ -129,3 +130,15 @@ Design should be durable | Design will be portable
 |     |       |LCD Display|LED Display|Buzzer|Speaker|
 |6.|Storing the pens|<img src="https://github.com/CEER-G/G3/blob/main/acrylic.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/foam.jpg" height=100px width=100px/>|
 |     |       |Acrylic|Foam|      |     |
+
+## 2.6 Pugh Chart
+|Design Objectives|Weights|Abhishek|Chandni|Swayam|Sachin|
+|-----------------|-------|--------|-------|------|------|
+|Safety|9|Datum|-|+|++|
+|Ease of use|6|Datum|+|+|++|
+|Portability|5|Datum|+|-|++|
+Use of standard parts|7|Datum|--|+|-|
+|cost|5|Datum|+|+|+|
+|Score(+)|    |   |16|27|45|
+|Score(-)|   |   |-23|-5|-7|
+|Total|32|0|-7|22|38|
