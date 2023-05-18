@@ -143,6 +143,393 @@ Use of standard parts|7|Datum|--|+|-|
 |Score(-)|   |   |-23|-5|-7|
 |Total|32|0|-7|22|38|
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_353b/AC/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_353b/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:black;
+	font-size:12.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font6
+	{color:black;
+	font-size:12.0pt;
+	font-weight:700;
+	font-style:italic;
+	text-decoration:none;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	text-align:center;
+	border:.5pt solid black;
+	white-space:normal;}
+.xl66
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	text-align:left;
+	border:.5pt solid black;
+	white-space:normal;}
+.xl67
+	{color:black;
+	text-align:left;
+	vertical-align:top;
+	border:.5pt solid black;
+	white-space:normal;}
+.xl68
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid black;
+	border-right:.5pt solid black;
+	border-bottom:none;
+	border-left:.5pt solid black;
+	white-space:normal;}
+.xl69
+	{color:windowtext;
+	border-top:none;
+	border-right:.5pt solid black;
+	border-bottom:none;
+	border-left:.5pt solid black;}
+.xl70
+	{color:windowtext;
+	border-top:none;
+	border-right:.5pt solid black;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;}
+.xl71
+	{font-size:14.0pt;
+	font-weight:700;
+	text-align:center;
+	background:#CCCCCC;
+	mso-pattern:#CCCCCC none;}
+-->
+</style>
+</head>
+
+<body link="#1155CC" vlink="#1155CC">
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_2196/AC/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_2196/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:black;
+	font-size:12.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font6
+	{color:black;
+	font-size:12.0pt;
+	font-weight:700;
+	font-style:italic;
+	text-decoration:none;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	text-align:center;
+	border:.5pt solid black;
+	white-space:normal;}
+.xl66
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	text-align:left;
+	border:.5pt solid black;
+	white-space:normal;}
+.xl67
+	{color:black;
+	text-align:left;
+	vertical-align:top;
+	border:.5pt solid black;
+	white-space:normal;}
+.xl68
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid black;
+	border-right:.5pt solid black;
+	border-bottom:none;
+	border-left:.5pt solid black;
+	white-space:normal;}
+.xl69
+	{color:windowtext;
+	border-top:none;
+	border-right:.5pt solid black;
+	border-bottom:none;
+	border-left:.5pt solid black;}
+.xl70
+	{color:windowtext;
+	border-top:none;
+	border-right:.5pt solid black;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;}
+.xl71
+	{font-size:14.0pt;
+	font-weight:700;
+	text-align:center;
+	background:#CCCCCC;
+	mso-pattern:#CCCCCC none;}
+-->
+</style>
+</head>
+
+<body link="#1155CC" vlink="#1155CC">
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_2196/AC/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_2196/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:black;
+	font-size:12.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font6
+	{color:black;
+	font-size:12.0pt;
+	font-weight:700;
+	font-style:italic;
+	text-decoration:none;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	text-align:center;
+	border:.5pt solid black;
+	white-space:normal;}
+.xl66
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	text-align:left;
+	border:.5pt solid black;
+	white-space:normal;}
+.xl67
+	{color:black;
+	text-align:left;
+	vertical-align:top;
+	border:.5pt solid black;
+	white-space:normal;}
+.xl68
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:"\0022Times New Roman\0022";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid black;
+	border-right:.5pt solid black;
+	border-bottom:none;
+	border-left:.5pt solid black;
+	white-space:normal;}
+.xl69
+	{color:windowtext;
+	border-top:none;
+	border-right:.5pt solid black;
+	border-bottom:none;
+	border-left:.5pt solid black;}
+.xl70
+	{color:windowtext;
+	border-top:none;
+	border-right:.5pt solid black;
+	border-bottom:.5pt solid black;
+	border-left:.5pt solid black;}
+.xl71
+	{font-size:14.0pt;
+	font-weight:700;
+	text-align:center;
+	background:#CCCCCC;
+	mso-pattern:#CCCCCC none;}
+-->
+</style>
+</head>
+
+<body link="#1155CC" vlink="#1155CC">
+
+
 ## 2.7 Subsystem List
 |Sl.No|Subsystem List|
 |-----|--------------|
@@ -166,7 +553,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_353b/AC/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/abhis/AppData/Local/Packages/oice_16_974fa576_32c1d314_353b/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -287,7 +673,6 @@ td
 	background:#FFE599;
 	mso-pattern:#FFE599 none;}
 -->
-</style>
 </head>
 
 <body link="#1155CC" vlink="#1155CC">
