@@ -841,13 +841,13 @@ Activity 3- 15 mins |   |   |   |  
 -- | -- | -- | -- | --
 Activity 3  :   Interaction Details
   |   |   |   |   |  
-Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 |   |  
+Storing Unit| Interface Unit | Sensing Unit | Dispensing Unit |   |  
 Spatial |   | + |   |   |  
 Data | + | + | + |   |  
 Material | + | + | + |   |  
   |   |   |   |   |  
   |   |   |   |   |  
-Subsystem 2 | Subsystem 1 | Subsystem 2 | Subsystem 3 |   |  
+Interface Unit| Storing Unit | Interface Unit | Subsystem 3 |   |  
 Spatial |   |   | + |   |  
 Data | + | + | + |   |  
 Material | + | + | + |   |  
