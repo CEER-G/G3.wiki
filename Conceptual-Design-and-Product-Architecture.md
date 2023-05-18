@@ -119,7 +119,7 @@ Design should be durable | Design will be portable
 |Sno|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
 |---|-------------|-------|-------|-------|-------|
 |1.|Sensing the coin|<img src="https://github.com/CEER-G/G3/blob/main/infrared.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/proximity.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/ultrasonic%20sensor.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/photoelectric%20sensor.jpg" height=100px width=100px/>|
-|   |               |Inrared Sensor|Proximity Sensor|Ultrasonic Sensor|Photoelectric Sensor
+|   |               |Infrared Sensor|Proximity Sensor|Ultrasonic Sensor|Photoelectric Sensor
 |2.|Pen movement|<img src="https://github.com/CEER-G/G3/blob/main/conveyoe%20belt.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/roller%20belt.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/pneumatic%20conveyor.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/chute%20conveyor.jpg" height=100px width=100px/>|
 |    |              |Conveyor Belt|Roller Belt|Pneumatic Conveyor|Chute Conveyor|
 |3.|Dispenser|<img src="https://github.com/CEER-G/G3/blob/main/servo%20m.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/dc.jpg" height=100px width =100px/>|<img src="https://github.com/CEER-G/G3/blob/main/stepper%20motor.jpg" height=100px width=100px/>|
