@@ -109,12 +109,21 @@ Design should be durable | Design will be portable
 
 
 ## 2.3 Function Clustering
-![image](https://user-images.githubusercontent.com/131332266/236850166-6eba8d30-897c-47ea-8978-12d1b0a681f3.png)
+![image](https://github.com/CEER-G/G3/assets/131332266/732fc207-4ea9-43ec-b924-8417913452d8)
+
 ## 2.4 Sub Systems Identified
 1. Storing Unit
 2. Interfacing Unit
 3. Sensing Unit
 4. Dispensing Unit
+
+## Design1: Abhishek
+
+<img src="" height=500px width=500px/>
+
+## Design2: Chandni
+
+## Design
 ## 2.5 Establishing Means- Morphological Chart
 |Sno|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
 |---|-------------|-------|-------|-------|-------|
