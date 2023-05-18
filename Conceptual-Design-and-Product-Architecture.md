@@ -123,7 +123,9 @@ Design should be durable | Design will be portable
 
 ## Design2: Chandni
 
-## Design
+## Design3: Swayam
+
+## Design4: Sachin
 ## 2.5 Establishing Means- Morphological Chart
 |Sno|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
 |---|-------------|-------|-------|-------|-------|
