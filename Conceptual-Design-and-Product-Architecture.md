@@ -142,3 +142,14 @@ Use of standard parts|7|Datum|--|+|-|
 |Score(+)|    |   |16|27|45|
 |Score(-)|   |   |-23|-5|-7|
 |Total|32|0|-7|22|38|
+
+## 2.7 Subsystem List
+|Sl.No|Subsystem List|
+|-----|--------------|
+|1|Storing Unit|
+|2|Interface Unit|
+|3|Sensing Unit|
+|4|Dispensing Unit|
+
+## 2.8 Interaction Details
+
