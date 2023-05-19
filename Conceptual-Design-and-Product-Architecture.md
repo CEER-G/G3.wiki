@@ -122,6 +122,7 @@ Design should be durable | Design will be portable
 <img src="https://github.com/CEER-G/G3/blob/main/Abhishek%20d.jpg" height=500px width=500px/>
 
 ## Design2: Chandni
+<img src="https://github.com/CEER-G/G3/blob/main/chde.jpg" height=500px width=500px/>
 
 ## Design3: Swayam
 
