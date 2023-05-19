@@ -281,9 +281,10 @@ Dispensing   the pen | Servo Motor | Steper Motor | DC Motor | Servo Motor
 |Portability|5|Datum|+|-|++|
 Use of standard parts|7|Datum|--|+|-|
 |cost|5|Datum|+|+|+|
-|Score(+)|    |   |16|27|45|
+|Maintenance|8|Datum|+|+|++|
+|Score(+)|    |   |24|35|61|
 |Score(-)|   |   |-23|-5|-7|
-|Total|32|0|-7|22|38|
+|Total|40|0|1|30|54|
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -679,24 +680,28 @@ td
 |  |Portability|0|Datum|
 |   |Use of standard parts|0|Datum|
 |   |Cost|0|Datum|
+|Maintenance|0|Datum|
 |  |   |   |  |
 |2| Safety|-9|Due to improper design|
 |  |Ease of use|6|Wants more modification|
 |  |Portability|5|Due to heavy weight|
 |   |Use of standard parts|-7|Not aware of components|
 |   |cost|5|Cost is fixed i.e.3500|
+|Maintenance|8|Arrangement of components is good|
 |  |   |   |   |
 |3|Safety|9|Proper design|
 |  |Ease of use|6|Light weighted components are used|
 |   |Portability|-5|Some of the components are not portable|
 |   |Use of standard parts|7|Aware of components|
 |   |Cost|5|cost is fixed i.e.3500|
+|Maintenance|8|Proper design|
 |  |   |   |  |
 |4|Safety|18|Proper design with proper concept|
 |  |Ease of use|12|Modified and light weighted components|
 |   |Portability|10|Light weighted components|
 |   |Use of standard parts|-7|Aware about components|
 |  |Cost|5|cost is fixed i.e. 3500|
+|Maintenance|16|Proper design |
  
 
 
