@@ -680,28 +680,28 @@ td
 |  |Portability|0|Datum|
 |   |Use of standard parts|0|Datum|
 |   |Cost|0|Datum|
-|Maintenance|0|Datum|
+|    |Maintenance|0|Datum|
 |  |   |   |  |
 |2| Safety|-9|Due to improper design|
 |  |Ease of use|6|Wants more modification|
 |  |Portability|5|Due to heavy weight|
 |   |Use of standard parts|-7|Not aware of components|
 |   |cost|5|Cost is fixed i.e.3500|
-|Maintenance|8|Arrangement of components is good|
+|    |Maintenance|8|Arrangement of components is good|
 |  |   |   |   |
 |3|Safety|9|Proper design|
 |  |Ease of use|6|Light weighted components are used|
 |   |Portability|-5|Some of the components are not portable|
 |   |Use of standard parts|7|Aware of components|
 |   |Cost|5|cost is fixed i.e.3500|
-|Maintenance|8|Proper design|
+|   |Maintenance|8|Proper design|
 |  |   |   |  |
 |4|Safety|18|Proper design with proper concept|
 |  |Ease of use|12|Modified and light weighted components|
 |   |Portability|10|Light weighted components|
 |   |Use of standard parts|-7|Aware about components|
 |  |Cost|5|cost is fixed i.e. 3500|
-|Maintenance|16|Proper design |
+|  |Maintenance|16|Proper design |
  
 
 
