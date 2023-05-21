@@ -116,8 +116,23 @@ Design should be durable | Design will be portable
 2. Interfacing Unit
 3. Sensing Unit
 4. Dispensing Unit
+# 2.5 Generated Concepts
 
-## 2.5 Establishing Means- Morphological Chart
+##  Design concept1: Abhishek
+
+<img src="https://github.com/CEER-G/G3/blob/main/Abhishek%20d.jpg" height=500px width=500px/>
+
+##  Design2: Chandni
+<img src="https://github.com/CEER-G/G3/blob/main/chde.jpg" height=500px width=500px/>
+
+##  Design3: Swayam
+<img src="https://github.com/719ABHI/sample/blob/main/swayamdesign.jpg" height=500px width=500px/>
+
+## Design4: Sachin
+
+
+
+## 2.6 Establishing Means- Morphological Chart
 |Sno|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
 |---|-------------|-------|-------|-------|-------|
 |1.|Sensing the coin|<img src="https://github.com/CEER-G/G3/blob/main/infrared.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/proximity.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/ultrasonic%20sensor.jpg" height=100px width=100px/>|<img src="https://github.com/CEER-G/G3/blob/main/photoelectric%20sensor.jpg" height=100px width=100px/>|
@@ -263,7 +278,7 @@ Dispensing   the pen | Servo Motor | Steper Motor | DC Motor | Servo Motor
 </html>
 
 
-## 2.6 Pugh Chart
+## 2.7 Pugh Chart
 |Design Objectives|Weights|Abhishek|Chandni|Swayam|Sachin|
 |-----------------|-------|--------|-------|------|------|
 |Safety|9|Datum|-|+|++|
@@ -662,7 +677,7 @@ td
 
 <body link="#1155CC" vlink="#1155CC">
 
-## 2.7 Justification for the score given
+## 2.8 Justification for the score given
 |Design no|Objective|Score Allocated|Justification for the score|
 |---------|---------|---------------|---------------------------|
 |1|Safety|0|Datum|
@@ -695,7 +710,7 @@ td
  
 
 
-## 2.8 Subsystem List
+## 2.9 Subsystem List
 |Sl.No|Subsystem List|
 |-----|--------------|
 |1|Storing Unit|
@@ -703,7 +718,7 @@ td
 |3|Sensing Unit|
 |4|Dispensing Unit|
 
-## 2.9 Interaction Details
+## 2.10 Interaction Details
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
