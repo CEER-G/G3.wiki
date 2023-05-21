@@ -261,7 +261,7 @@ td
 Subfunctions | Concept   1 | Concept   2 | Concept   3 | Concept   4
 Store   Multiple pens | Acrylic | Acrylic | Acrylic | Acrylic
 Easily   Movable | Slope | Belt drive | Spring | Belt drive
-Process   Complition | Led | LED | Buzzer | LCD display
+Process   Complition | Oled display | LED | Buzzer | LCD display
 Sensing the   coin | PIR sensor | Proximity | Ultrasonic | IR sensor
 Source | Adaptor | Battery | Adaptor | Adaptor
 Dispensing   the pen | Servo Motor | Steper Motor | DC Motor | Servo Motor
