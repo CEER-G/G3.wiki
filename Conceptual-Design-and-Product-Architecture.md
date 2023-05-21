@@ -864,17 +864,17 @@ Data | + | + | + |   |  
 Material | + | + | + |   |  
   |   |   |   |   |  
   |   |   |   |   |  
-Interface Unit| Storing Unit | Interface Unit | Subsystem 3 |   |  
+Interface Unit| Storing Unit | Interface Unit | Sensing Unit |   |  
 Spatial |   |   | + |   |  
 Data | + | + | + |   |  
 Material | + | + | + |   |  
   |   |   |   |   |  
-Subsystem 3 | Subsystem 1 | Subsystem 3 | Subsystem 4 |   |  
+Sensing Unit | Storing Unit | Sensing Unit | Dispensing Unit |   |  
 Spatial |   | + |   |   |  
 Data | + | + | + |   |  
 Material | + | + | + |   |  
   |   |   |   |   |  
-Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3 |   |  
+Dispensing Unit | Storing Unit | Interface Unit | Sensing Unit |   |  
 Spatial |   |   | + |   |  
 Data | + | + | + |   |  
 Material | + | + | + |   |  
