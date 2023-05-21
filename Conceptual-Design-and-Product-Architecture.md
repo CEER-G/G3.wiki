@@ -118,20 +118,6 @@ Design should be durable | Design will be portable
 4. Dispensing Unit
 # 2.5 Generated Concepts
 
-##  Design concept1: Abhishek
-
-<img src="https://github.com/CEER-G/G3/blob/main/Abhishek%20d.jpg" height=500px width=500px/>
-
-##  Design2: Chandni
-<img src="https://github.com/CEER-G/G3/blob/main/chde.jpg" height=500px width=500px/>
-
-##  Design3: Swayam
-<img src="https://github.com/719ABHI/sample/blob/main/swayamdesign.jpg" height=500px width=500px/>
-
-## Design4: Sachin
-
-
-
 ## 2.6 Establishing Means- Morphological Chart
 |Sno|Sub-Functions|Means 1|Means 2|Means 3|Means 4|
 |---|-------------|-------|-------|-------|-------|
