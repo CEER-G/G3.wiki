@@ -125,6 +125,7 @@ Design should be durable | Design will be portable
 <img src="https://github.com/CEER-G/G3/blob/main/chde.jpg" height=500px width=500px/>
 
 ## Design3: Swayam
+<img src="https://github.com/719ABHI/sample/blob/main/swayamdesign.jpg" height=500px width=500px/>
 
 ## Design4: Sachin
 ## 2.5 Establishing Means- Morphological Chart
