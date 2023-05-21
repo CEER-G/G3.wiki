@@ -1,4 +1,13 @@
 #  Reference Image
+## Assign weightage to the objectives
+|Objectives|Weights|
+|----------|-------|
+|Safety|9|
+|Ease of Use|6|
+|Portability|5|
+|Use of Standard parts|7|
+|Cost|5|
+|Maintenance|8|
 
 
 ## 5.2 Pugh Chart
