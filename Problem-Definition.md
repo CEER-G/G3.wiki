@@ -1,5 +1,5 @@
 # Need Statement: 
- A shopkeeper wants to buy a semiautomatic pen dispensing machine because of increase in demand of students.
+ A shopkeeper wants to buy a semiautomatic pen dispensing machine because of increase in demand of pens.
 ## 1.1 Question and Answer
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -98,15 +98,14 @@ td
 2 | Do you want   semiautomatic or automatic machine? | We want semiautomatic   machine. | yes |   |  
 3 | Do you want portable   or fixed machine? | We want portable   machine. | yes |   |  
 4 | What should be the   weight of the machine? | less than 5 kg. |   |   | yes
-5 | What must be the   dimension of the machine? | 1.5ft*1.5ft*1.5ft. |   |   | yes
+5 | What must be the   dimension of the machine? | 1ft*1ft*1ft. |   |   | yes
 6 | How the Machine   should be powered? | Ac source | yes |   |  
-7 | It should despense   single colour or multiple colour pen? | Single colour pen. |   |   | yes
-8 | Which colour pen do   you want dispense? | Blue | Yes |   |  
-9 | What type of   dispensing system do you want? | It should work on   sensor. |   | yes |  
-10 | How you are going to   show process completion? | Through Display |   | yes |  
-11 | What is the budget? | 4000/- |   |   | yes
-12 | Do you want coin   based or bluetooth based machine? | Coin based. |   | Yes |  
-13 | How much rupees pen   do you want to dispense? | 10 rupees. |   |   | yes
+7 | It should despense   single colour or multiple colour pen? | Single colour pen. |   |   | yes 
+8 | What type of   dispensing system do you want? | It should work on   sensor. |   | yes |  
+9 | How you are going to   show process completion? | Through Display |   | yes |  
+10 | What is the budget? | 3500/- |   |   | yes
+
+
 
 
 
@@ -179,7 +178,6 @@ Sl.No | Observation From Surveys | Requirements
 2 | No of pen to be dispensed | One at a time.
 3 | Cost | It should be build with in minimum budget.
 4 | Material to be used | Material used to build, must be non toxic and light in weight.
-5 |   |  
 
 
 
@@ -253,7 +251,6 @@ Sl.No | Objectives
 1 | Machine Should be Semi-automatic
 2 | Machine should be portable.
 3 | Battery should be Ac powered
-4 | The machine should dispense blue or black pen
 
 
 
@@ -327,10 +324,9 @@ td
 -- | --
 Sl.No | Constraints
 1 | Machine should be less than 5kg.
-2 | Dimensions 1.5 cubic ft.
+2 | Dimensions 1 cubic ft.
 3 | Machine should dispense one pen at a time.
-4 | 10 Rupees pen should be dispensed.
-5 | Cost of machine should be within Rs-4000
+4 | Cost of machine should be within Rs-3500
 
 
 
@@ -406,9 +402,6 @@ Sl.No | Functioms
 1 | The dipensing machine should be made
 2 | Sense the coin
 3 | The completion of process should be displayed
-4 | The Machine use coin to dispense
-5 | Hold the multiple pen
-6 | Moving of pen
 
 
 
