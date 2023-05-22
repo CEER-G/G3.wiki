@@ -104,6 +104,7 @@ td
 8 | What type of   dispensing system do you want? | It should work on   sensor. |   | yes |  
 9 | How you are going to   show process completion? | Through Display |   | yes |  
 10 | What is the budget? | 3500/- |   |   | yes
+11 | How does a pen dispensing machine ensure that users pay for the pens they dispense? | A pen dispensing machine typically includes a payment system that can accept coins |  | yes |  |
 
 
 
