@@ -13,5 +13,5 @@
 
 ### 4. Swayam
 
-<img src="" height=500px width=500px />
+<img src="https://github.com/CEER-G/G3/blob/main/swayam%20assessment.jpg" height=500px width=500px />
 
